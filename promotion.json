@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "title": "Try our new app",
+  "message": "Short promo text here.",
+  "image_url": "https://raw.githubusercontent.com/USER/REPO/BRANCH/promo.png",
+  "store_url": "https://play.google.com/store/apps/details?id=OTHER_PACKAGE",
+  "button_text": "Install",
+  "skippable": true,
+  "cooldown_hours": 48,
+  "min_version_code_to_show": 1
+}
